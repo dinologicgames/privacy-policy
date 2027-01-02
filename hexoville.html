@@ -27,7 +27,7 @@
 <main>
 
 <h1>Hexoville – Privacy Policy</h1>
-<p class="meta">Last updated: December 30, 2026</p>
+<p class="meta">Last updated: January 2, 2027</p>
 
 <p>Hexoville (the "Game") is a mobile logic puzzle game for Android published by <strong>Dino Logic Games</strong> ("we", "us"). This policy explains what information the Game collects, how it is used, and what choices you have.</p>
 <p><strong>The Game is in testing. Early test versions, including 1.0.0 (12), work differently: see <a href="#test-versions">section 6</a>.</strong></p>
@@ -55,8 +55,8 @@
     <tr><td>Advertising ID of the device (Google advertising ID)</td><td>Showing and measuring ads; personalized ads; preventing ad fraud; analytics (where consent is required, only if you have agreed)</td><td>Ad services, Firebase Analytics</td></tr>
     <tr><td>Approximate location (country or region, derived from the IP address)</td><td>Analytics; showing ads; preventing ad fraud; game settings</td><td>Firebase, ad services</td></tr>
     <tr><td>Device or app identifiers, such as an app-instance ID</td><td>Analytics; showing and measuring ads; preventing ad fraud; app stability; game settings</td><td>Firebase, ad services</td></tr>
-    <tr><td>Interactions with the Game (for example, levels started and completed, ads watched)</td><td>Analytics: understanding how the Game is played and improving it; showing and measuring ads; preventing ad fraud</td><td>Firebase Analytics, ad services</td></tr>
-    <tr><td>Purchase history (the purchase that removes ads)</td><td>Analytics; showing and measuring ads</td><td>Firebase, ad services</td></tr>
+    <tr><td>Interactions with the Game (for example, levels and mini-games started and finished, their results, coins spent on buildings, ads watched). What is recorded depends on the version of the Game</td><td>Analytics: understanding how the Game is played and improving it; showing and measuring ads; preventing ad fraud</td><td>Firebase Analytics, ad services</td></tr>
+    <tr><td>Purchase history (the purchase that removes ads, in versions of the Game that offer it)</td><td>Analytics; showing and measuring ads</td><td>Firebase, ad services</td></tr>
     <tr><td>User identifiers assigned by the ad services</td><td>Operation of the ad services</td><td>Ad services</td></tr>
     <tr><td>Crash logs</td><td>Finding and fixing crashes</td><td>Firebase Crashlytics</td></tr>
     <tr><td>Diagnostics (device model, operating-system version, app performance)</td><td>Analytics and app stability; showing and measuring ads; preventing ad fraud</td><td>Firebase, ad services</td></tr>
@@ -69,35 +69,34 @@
 <ul>
   <li><strong>Firebase (Google)</strong> – Analytics, Crashlytics (crash reports) and Remote Config (game settings). See <a href="https://firebase.google.com/support/privacy">Firebase privacy information</a>.</li>
   <li><strong>Unity LevelPlay</strong> – shows advertising in the Game from the ad networks <strong>Unity Ads</strong> and <strong>ironSource Ads</strong>. See the <a href="https://unity.com/legal/privacy-policy">Unity privacy policy</a>.</li>
-  <li><strong>Google Play In-App Review</strong> – shows the Google Play rating window. The rating is handled by Google Play.</li>
   <li><strong>GitHub Pages</strong> – hosts the list of our own games that the Game may advertise. When the Game loads this list, GitHub receives the IP address of the device. See the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub privacy statement</a>.</li>
-  <li><strong>Google Play Billing</strong> – processes the optional purchase that removes ads. We receive no payment details; payments are handled entirely by Google Play.</li>
+  <li><strong>Google Play Billing</strong> – processes the optional purchase that removes ads, in versions of the Game that offer it. We receive no payment details; payments are handled entirely by Google Play.</li>
 </ul>
 <p>The Game also sends a small request to our website, dino-logic-games.com, to check whether the device is online. As with any request, the site receives the IP address of the device.</p>
 <p>We may add other advertising partners in the future; this list will be updated when we do.</p>
 
 <h2>5. Advertising, analytics and your consent</h2>
-<p>The Game is free and shows ads: banners, full-screen ads and rewarded ads that the player chooses to watch. Ads can be removed with an in-app purchase. Our advertising partners may use the advertising ID to show ads that match your interests and to measure ad performance.</p>
+<p>The Game is free and shows ads: banners, full-screen ads and rewarded ads that the player chooses to watch. Some versions of the Game offer an optional in-app purchase that removes banners and full-screen ads between levels. Rewarded ads stay available after it, because the player chooses to watch them, so the advertising services keep working and your consent choice still applies. Our advertising partners may use the advertising ID to show ads that match your interests and to measure ad performance.</p>
 <ul>
   <li>If you are in the European Economic Area, the United Kingdom or Switzerland, or if the Game cannot determine your region, it asks for your consent to <strong>advertising and analytics</strong> in its own window when you first start it. Choose <strong>Agree</strong> to allow both, or open <strong>More Options</strong> to refuse.</li>
   <li>In these cases, until you agree, Firebase Analytics does not collect data and the advertising services are not started. If you refuse, they stay off, and the Game only advertises our own games.</li>
   <li><strong>Crash reports and game settings do not depend on this choice.</strong> Firebase Crashlytics and Firebase Remote Config work from the first start of the Game, before you answer and also if you refuse. Crashlytics helps us find and fix crashes, and Remote Config delivers the settings of the Game, for example how often ads appear. They process technical data: the device model, the operating-system and Game versions, language, country, time zone, an identifier of the app installation and, for crash reports, details of the crash. We do not use this data to personalize ads.</li>
   <li><strong>Ads for our own games.</strong> So as not to advertise a game you already have, the Game checks on your device which of our own games are installed. It does not look at any other apps. The names of the installed games are not stored or sent anywhere; the only result of this check that Firebase Analytics may receive, when it is on, is the number of our ads left after it. Firebase Analytics, when it is on, also counts when our ads are shown, tapped and closed. When you tap such an ad, the link to Google Play says which game and which ad you came from and where the ad was shown. It contains no identifier of you or your device.</li>
-  <li>You can change your choice at any time: tap the <strong>?</strong> button in the Game and choose <strong>Ad Preferences</strong>.</li>
+  <li>You can change your choice at any time: in the Game, open <strong>Settings → Information → Ad Preferences</strong>.</li>
   <li>You can reset or delete your advertising ID, or opt out of personalized ads, in your device settings (Android Settings → Google → Ads, or Settings → Privacy → Ads).</li>
 </ul>
 
 <h2 id="test-versions">6. Early test versions</h2>
 <p>Early test versions of the Game do not yet have all of its features. If your version shows no ads and has no consent window, as in version 1.0.0 (12), the following applies instead of what this policy says about ads, purchases and consent:</p>
 <ul>
-  <li>The Game shows no ads, including ads for our own games, offers no purchases, sends no reminders and does not ask for a rating. The advertising services and Google Play Billing listed in section 4 are not started.</li>
+  <li>The Game shows no ads, including ads for our own games, offers no purchases and sends no reminders. The advertising services and Google Play Billing listed in section 4 are not started.</li>
   <li><strong>There is no consent window.</strong> Firebase Analytics works from the first start of the Game in all countries and cannot be turned off in the Game. It may also use the advertising ID.</li>
   <li>Firebase Crashlytics also works from the first start of the Game.</li>
   <li>If you do not want this, uninstall the Game. You can also ask us to delete the data as described in section 9.</li>
 </ul>
 
 <h2>7. Notifications</h2>
-<p>With your permission, the Game may show reminder notifications. They are created locally on the device and contain no personal data. You can turn them off at any time in the device settings.</p>
+<p>With your permission, the Game may show reminder notifications. They are created locally on the device and contain no personal data. You can turn them off at any time in the Settings of the Game or in the device settings.</p>
 
 <h2>8. Data retention and security</h2>
 <p>Analytics and crash data are kept only as long as needed for the purposes above and are deleted automatically after the retention periods configured in our Firebase project. Data is sent over encrypted (HTTPS) connections. Game progress stays on your device and is deleted when you uninstall the Game.</p>
@@ -106,7 +105,7 @@
 <p>You can at any time:</p>
 <ul>
   <li>Ask us to access or delete the data related to your use of the Game, or ask us to stop collecting it. Write to <a href="mailto:support@dino-logic-games.com?subject=Delete%20my%20data%20%E2%80%93%20Hexoville">support@dino-logic-games.com</a> with the subject "Delete my data – Hexoville". We will reply within 30 days.</li>
-  <li>Withdraw your consent to advertising and analytics: tap the <strong>?</strong> button in the Game and choose <strong>Ad Preferences</strong>.</li>
+  <li>Withdraw your consent to advertising and analytics: in the Game, open <strong>Settings → Information → Ad Preferences</strong>.</li>
   <li>Stop all collection by uninstalling the Game. Clearing the app data (Android Settings → Apps → Hexoville → Storage → Clear data) also resets the identifier used by the analytics service.</li>
 </ul>
 <p>Because we do not collect names or e-mail addresses, we cannot find data by the name of a person. To help us locate the data, please include in your message the device model and the approximate dates when the Game was used.</p>
